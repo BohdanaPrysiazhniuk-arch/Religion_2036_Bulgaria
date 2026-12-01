@@ -1,0 +1,19 @@
+variant,outcome,central
+baseline,believing,0.8355519488400149
+baseline,belonging,0.7262251209983659
+baseline,practising,0.17448658543726023
+births -15%,believing,0.8357110171719149
+births -15%,belonging,0.7290417359652577
+births -15%,practising,0.1741817662457908
+births +15%,believing,0.8354044841637164
+births +15%,belonging,0.7236139713786444
+births +15%,practising,0.17476916879538512
+mortality x0.8,believing,0.8353062821807686
+mortality x0.8,belonging,0.7285824976358215
+mortality x0.8,practising,0.17465799161682405
+mortality x1.2,believing,0.8358028951546016
+mortality x1.2,belonging,0.7241463621145546
+mortality x1.2,practising,0.17436466682601587
+2017 age structure frozen,believing,0.8370261260550029
+2017 age structure frozen,belonging,0.7733360102335509
+2017 age structure frozen,practising,0.17547512717593539
